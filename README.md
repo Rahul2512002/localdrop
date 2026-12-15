@@ -33,6 +33,3 @@ Turn on a phone or laptop hotspot (mobile data can be off) and connect the devic
 - The PIN controls access, but traffic is **not encrypted**. Use trusted networks only.
 - Phones appear only as browsers; they are not listed under "Nearby devices".
 - Some guest Wi-Fi networks block device-to-device traffic and UDP discovery.
-
-## License
-MIT (add a LICENSE file when you publish).
