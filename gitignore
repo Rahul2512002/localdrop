@@ -1,0 +1,6 @@
+# received files (never upload these)
+localdrop_files/
+__pycache__/
+*.pyc
+.venv/
+.spyderproject
